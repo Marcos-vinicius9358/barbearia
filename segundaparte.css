@@ -1,0 +1,89 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #1c1c1c;
+    height: 900px;
+    color: #f5f5f5;
+}
+
+.foto img {
+    width: 200px;
+    border-radius: 100px;
+}
+
+.foto {
+
+    text-align: center;
+    /* margin-top: 50px; */
+    padding: 50px;
+}
+
+.logo {
+    text-align: center;
+    font-size: 40px;
+}
+
+.log{
+    text-align: center;
+    font-size: 30px;
+    margin-top: 30px;
+}
+
+.btn-entrar button {
+    width: 200px;
+    height: 50px;
+    background-color: rgb(255, 255, 255);
+    color: #1c1c1c;
+    border-radius: 50px;
+}
+
+a {
+    text-decoration: none;
+    font-size: 26px;
+    color: #1c1c1c;
+}
+
+.btn-entrar {
+    text-align: center;
+    margin-top: 50px;
+
+
+}
+
+
+input{
+    display: flex;
+    height: 40px;
+    width: 320px;
+    padding: 10px;
+    border-radius: 50px;
+    font-size: 20px;
+
+}
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 50px;
+    
+}
+
+.conta a{
+    color: #f5f5f5;
+}
+
+.conta{
+    font-size: 22px;
+    text-align: center;
+    padding: 30px;
+    /* margin-top: 10px; */
+}
+
+.log{
+    margin-top: 20px;
+    font-size: 29px;
+}
